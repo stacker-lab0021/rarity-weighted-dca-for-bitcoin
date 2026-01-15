@@ -1,0 +1,46 @@
+# Intermediarios e temporarios
+docs/*.docx
+docs/.~lock.*
+docs/*_original
+
+# Dados nao reproduziveis / volumosos
+data/usdbrl_raw.json
+btc_coinmetrics.csv
+
+# Resultados gerados pelos scripts
+results_*/
+
+# Bancos de dados locais
+*.db
+*.sqlite
+
+# Notas internas
+notas.txt
+
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
