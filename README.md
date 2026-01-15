@@ -2,7 +2,7 @@
 
 Technical documentation and empirical validation of an adaptive DCA model for Bitcoin accumulation that weights contributions by the inverse of the price's tail probability relative to its moving average.
 
-**[Read the paper (English)](docs/stacker_paper_english.pdf)** · **[Ler o paper (Português)](docs/stacker_paper_portugues.pdf)**
+**[Read the paper (English)](stacker_paper_english.pdf)** · **[Ler o paper (Português)](stacker_paper_portugues.pdf)**
 
 ## Abstract
 
@@ -17,9 +17,8 @@ All code and data are available for reproduction.
 ## Repository structure
 
 ```
-├── docs/
-│   ├── stacker_paper_english.pdf     # Full paper (EN)
-│   └── stacker_paper_portugues.pdf   # Full paper (PT-BR)
+├── stacker_paper_english.pdf          # Full paper (EN)
+├── stacker_paper_portugues.pdf        # Full paper (PT-BR)
 ├── stacker_paper_v8_en.md            # Source markdown (EN)
 ├── stacker_paper_v8_pt.md            # Source markdown (PT-BR)
 ├── scripts/                          # Backtest and analysis code
